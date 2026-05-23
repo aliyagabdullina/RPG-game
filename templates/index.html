@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Псевдо-3D RPG</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div id="game-container">
+    <canvas id="view"></canvas>
+    <div id="panel">
+        <div id="log"></div>
+        <input type="text" id="speech" placeholder="Сказать вслух...">
+        <div>
+            <button class="btn" data-action="forward">Вперёд (W)</button>
+            <button class="btn" data-action="left">Влево (A)</button>
+            <button class="btn" data-action="right">Вправо (D)</button>
+            <button class="btn" data-action="turnaround">Разворот (S)</button>
+            <button class="btn" data-action="attack">Атака (Space)</button>
+            <button class="btn" id="speak-btn">Сказать</button>
+        </div>
+    </div>
+</div>
+<script src="/static/js/game.js"></script>
+</body>
+</html>
